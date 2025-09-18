@@ -1,0 +1,1116 @@
+fileFormatVersion: 2
+guid: c010d89ba1d3a404283987bbff940930
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 345
+        width: 81
+        height: 90
+      alignment: 9
+      pivot: {x: 0.6043522, y: 0.3004259}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6526c1a343598b4d9c3a235df6f7998
+      internalID: -132638428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 346
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c79e70cd566e25e4085e6866ba390b5d
+      internalID: 671245370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_2
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 353
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e1570ae6a7eaf4ebc0541beef725d2
+      internalID: 1385308136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_3
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 420
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10214e917ba192f408abb4b82f90c91e
+      internalID: 13788472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_4
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 417
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74d0d245d8a996740b4691734c8b7067
+      internalID: -766377838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_5
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 391
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 828ba70c34bab584dae3dfcd7f9cb349
+      internalID: 376290445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_6
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 365
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ba659b0cb23a364aa8e36f78932baf1
+      internalID: -1457199502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_7
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 359
+        width: 81
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 8.5, y: 39}
+        - {x: -21.5, y: 39}
+        - {x: -40.5, y: 24}
+        - {x: -40.5, y: -13}
+        - {x: -27.5, y: -39}
+        - {x: 4.5, y: -39}
+        - {x: 11.5, y: -24}
+        - {x: 40.5, y: -18}
+        - {x: 40.5, y: 0}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e3b5bd106085ba49997c9bd47f174ee
+      internalID: -1669994451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_8
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 214
+        width: 28
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5253525, y: 0.20498212}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5884fec7fb7b46c40b3384124e147104
+      internalID: 1237444538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_9
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 346
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec31187a60a1e64ea748f760e150b44
+      internalID: 1140985115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_10
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 333
+        width: 48
+        height: 78
+      alignment: 9
+      pivot: {x: 0.51547813, y: 0.70954776}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb288c0353078541aafde3d7eb9803e
+      internalID: -570300822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_11
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 363
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3328b60f2ad53f449b3e34d2944d37d
+      internalID: -1845490689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_12
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 329
+        width: 47
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5158094, y: 0.7446274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c49462d115056f4aabcaeed491a2d2e
+      internalID: -2069436976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_13
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 213
+        width: 28
+        height: 154
+      alignment: 9
+      pivot: {x: 0.47464862, y: 0.20959166}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d189f49591c91294983e3a8a6173bac0
+      internalID: -1594716605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_14
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 256
+        width: 82
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8be1becf5b72f5043afa7818b1dd5280
+      internalID: 2078310457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_15
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 254
+        width: 81
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aede0f41fab323d47b68ff75bc4cfe43
+      internalID: 395630989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_16
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 250
+        width: 38
+        height: 71
+      alignment: 9
+      pivot: {x: 0.53910345, y: 1.0127349}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06174e88644e7cc43939c1c6e4ce2f21
+      internalID: -1490495209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_17
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 230
+        width: 43
+        height: 94
+      alignment: 9
+      pivot: {x: 0.46544558, y: 0.95841104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5185a108556a034a873a2087ef95022
+      internalID: 3573967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_18
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 256
+        width: 88
+        height: 92
+      alignment: 9
+      pivot: {x: 0.51196253, y: 0.0652154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acc7c3f279212d54f84ac7203db44803
+      internalID: -1856291179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_19
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 230
+        width: 44
+        height: 94
+      alignment: 9
+      pivot: {x: 0.5000014, y: 0.9821219}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c404bcbb50478d43b919e24b8d1f770
+      internalID: 632477723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_20
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 250
+        width: 38
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5, y: 0.9885099}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da57850a63d1d04fbbcfb0a06ab78d0
+      internalID: -427430475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_21
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 167
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e08a5928867dec45b1598566ef690f9
+      internalID: 230474047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_22
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 148
+        width: 28
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e69c89ce6a975d4c9d1859322eb4271
+      internalID: 1349706205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_23
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 230
+        width: 67
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26bdd3bbd2a747945b7fccbd7d1d4e75
+      internalID: -1041412207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_24
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 148
+        width: 28
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f14a1668c4f6e234bb602903ee5ccfb7
+      internalID: -1825612250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_27
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 5
+        width: 83
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 632ed904ca892e945bbb95ae0158f37a
+      internalID: 439352131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_28
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 4
+        width: 106
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc4e86785b6f21c4eaacddf00ea34622
+      internalID: -1286589264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_29
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 178
+        width: 42
+        height: 49
+      alignment: 9
+      pivot: {x: 0.91305614, y: 0.91562295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 7, y: 24.5}
+        - {x: -13, y: 16.5}
+        - {x: -21, y: 2.5}
+        - {x: -21, y: -9.5}
+        - {x: -6, y: -24.5}
+        - {x: 10, y: -24.5}
+        - {x: 21, y: 10.5}
+        - {x: 21, y: 24.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67e65fc84132fee4686f38f036ef7eb6
+      internalID: -1275222921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_30
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 106
+        width: 30
+        height: 57
+      alignment: 9
+      pivot: {x: 0.4763387, y: 0.94834924}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 230c5c3b9b05309478b8642752ecd507
+      internalID: -325695371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_31
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 167
+        width: 47
+        height: 53
+      alignment: 9
+      pivot: {x: 0.7006057, y: 0.9696448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -4.5, y: 26.5}
+        - {x: -23.5, y: -16.5}
+        - {x: -5.5, y: -26.5}
+        - {x: 23.5, y: -26.5}
+        - {x: 23.5, y: 26.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c20e360145b1e2645b695a631d253199
+      internalID: 797421704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_32
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 106
+        width: 30
+        height: 57
+      alignment: 9
+      pivot: {x: 0.4763377, y: 0.9109869}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98129c7c8059446469003afeb1b3d62a
+      internalID: -1645592424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_33
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 167
+        width: 44
+        height: 52
+      alignment: 9
+      pivot: {x: 0.3542862, y: 0.95691884}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -22, y: 26}
+        - {x: -22, y: -26}
+        - {x: 10, y: -26}
+        - {x: 22, y: -19}
+        - {x: 22, y: -5}
+        - {x: 6, y: 26}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f22186ea3957946bada034567b8a14
+      internalID: -1151836029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_34
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 178
+        width: 46
+        height: 50
+      alignment: 9
+      pivot: {x: 0.12286112, y: 0.89976776}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23, y: 25}
+        - {x: -23, y: 10}
+        - {x: -13, y: -25}
+        - {x: 4, y: -25}
+        - {x: 23, y: -11}
+        - {x: 23, y: 11}
+        - {x: -1, y: 25}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81f25d385afde0548b5de10638f66b84
+      internalID: 1468192206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_35
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 106
+        width: 33
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5207316, y: 0.94409233}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ddfc1a33714ed2489ffe8d43e135220
+      internalID: 261808126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_38
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 45
+        width: 28
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5253547, y: 0.8897418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 742d0f224ab235d4097537dcfd3fd632
+      internalID: 806467352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_39
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 45
+        width: 28
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5000011, y: 0.9732572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba166c2feba346e439e5a78f368b38a4
+      internalID: -658486635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_40
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 46
+        width: 32
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5213795, y: 0.92442155}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166699c280ad0c64e8ca27d2897dec6a
+      internalID: 1306438011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_41
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 23
+        width: 91
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5454792f7ea64564da1403f157255fe1
+      internalID: -2117498414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_43
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 16
+        width: 23
+        height: 20
+      alignment: 9
+      pivot: {x: 0.9677668, y: 0.37672243}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cac3307904a5d3140be976f1ca6c5838
+      internalID: 1292520160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_44
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 16
+        width: 37
+        height: 25
+      alignment: 9
+      pivot: {x: 0.68779117, y: 0.94827604}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf0fea7985f1c194dbde25b94431a6d0
+      internalID: -153233910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_45
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 16
+        width: 23
+        height: 20
+      alignment: 9
+      pivot: {x: 1.0262371, y: 0.42155105}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f8242bd438ad944b8c56a60cacb1e4e
+      internalID: 999130405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_46
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 16
+        width: 37
+        height: 25
+      alignment: 9
+      pivot: {x: 0.6938493, y: 0.9124138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5063f3b0d85b81a4d8445d7169915546
+      internalID: 651621131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wulverblade-SoldierSheet_Refrence-1-1-1 copy_47
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 15
+        width: 36
+        height: 23
+      alignment: 9
+      pivot: {x: 0.19726562, y: 0.5715237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba710db45698e8f4b974b15056e14804
+      internalID: 347895904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_0: -132638428
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_1: 671245370
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_10: -570300822
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_11: -1845490689
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_12: -2069436976
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_13: -1594716605
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_14: 2078310457
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_15: 395630989
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_16: -1490495209
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_17: 3573967
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_18: -1856291179
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_19: 632477723
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_2: 1385308136
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_20: -427430475
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_21: 230474047
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_22: 1349706205
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_23: -1041412207
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_24: -1825612250
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_25: 394199690
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_26: -166387892
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_27: 439352131
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_28: -1286589264
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_29: -1275222921
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_3: 13788472
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_30: -325695371
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_31: 797421704
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_32: -1645592424
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_33: -1151836029
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_34: 1468192206
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_35: 261808126
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_36: 1395105952
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_37: -706422228
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_38: 806467352
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_39: -658486635
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_4: -766377838
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_40: 1306438011
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_41: -2117498414
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_42: -1572076976
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_43: 1292520160
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_44: -153233910
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_45: 999130405
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_46: 651621131
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_47: 347895904
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_48: -1237690584
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_49: 659216531
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_5: 376290445
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_50: 1143934644
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_6: -1457199502
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_7: -1669994451
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_8: 1237444538
+      Wulverblade-SoldierSheet_Refrence-1-1-1 copy_9: 1140985115
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
